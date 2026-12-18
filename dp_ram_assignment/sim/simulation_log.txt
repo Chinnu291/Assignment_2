@@ -1,0 +1,14 @@
+VCD info: dumpfile tb_dp_ram.vcd opened for output.
+--- 3.1 Basic test ---
+Addr 5   : wrote AAAA5555, read aaaa5555
+Addr 200 : wrote 0BADF00D, read 0badf00d
+Same cycle: wrote addr 20, read addr 5 -> aaaa5555 (expected AAAA5555)
+Addr 20  : read back 11111111 (expected 11111111)
+Read latency = 1 clock cycle(s) after the address is applied
+--- 3.2 Automatic memory test ---
+---------------------------------
+MEMORY TEST COMPLETE
+Addresses tested : 256
+Errors           : 0
+RESULT           : PASS
+testbench.sv:158: $finish called at 5306000 (1ps)
